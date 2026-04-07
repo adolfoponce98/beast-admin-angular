@@ -1,0 +1,1 @@
+# beast-admin-angular
